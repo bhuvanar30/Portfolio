@@ -128,17 +128,17 @@ section{ padding-block: clamp(3.4rem, 7.5vw, 6.5rem); position:relative; }
 .sh3{ width:120px; height:120px; background: var(--sage-soft); border-radius:46% 54% 60% 40%/ 52% 44% 56% 48%; right:22vw; bottom:2vh; }
 @media (max-width:60rem){ .sh3{ display:none; } .sh1,.sh2{ opacity:.4; } }
 
-.hero-grid{ position:relative; z-index:2; display:grid; grid-template-columns: 1.2fr .9fr; gap: clamp(1.4rem,4vw,3.2rem); align-items:center; }
+.hero-grid{ position:relative; z-index:2; display:grid; grid-template-columns: 1.15fr minmax(300px, 360px); gap: clamp(1.4rem,4vw,3rem); align-items:center; }
 @media (max-width:60rem){ .hero-grid{ grid-template-columns:1fr; } }
 .eyebrow{ display:inline-block; color: var(--clay); font-weight:700; font-size:.9rem; margin-bottom:1rem; letter-spacing:.01em; }
-.hero h1{ font-size: clamp(2rem, 1rem + 4.8vw, 5rem); font-weight:800; letter-spacing:-0.02em; line-height:1.14; overflow-wrap:break-word; word-break:break-word; }
+.hero h1{ font-size: clamp(2rem, 1rem + 3.4vw, 4.3rem); font-weight:800; letter-spacing:-0.02em; line-height:1.14; overflow-wrap:break-word; word-break:break-word; }
 .hero-copy{ min-width:0; }
 .hero h1 .w{ display:inline-block; }
 .hero .tagline{ font-size: clamp(1.08rem, 1rem + 0.55vw, 1.34rem); color: var(--ink-2); max-width: 40ch; margin-top:1.3rem; line-height:1.5; font-weight:500; }
 .hero .sub{ font-family: var(--display); font-style:italic; font-weight:500; font-size: clamp(1.02rem,1rem+.4vw,1.3rem); margin-top:.7rem; color: var(--ink); }
 .hero-cta{ display:flex; gap:.7rem; flex-wrap:wrap; margin-top:1.8rem; }
 
-.hero-portrait{ position:relative; max-width:280px; margin-left:auto; }
+.hero-portrait{ position:relative; width:100%; max-width:360px; margin-left:auto; }
 .hero-portrait figure{ margin:0; position:relative; border-radius: var(--radius-lg); overflow:hidden; border:1.5px solid var(--hair); box-shadow: var(--shadow); background: var(--paper-2); }
 .hero-portrait img{ width:100%; aspect-ratio: 3/3.3; object-fit:cover; }
 .hero-portrait .tag{ position:absolute; left:-10px; bottom:22px; z-index:3; background: var(--paper); color: var(--ink); border:1.5px solid var(--hair); box-shadow: var(--shadow-sm); font-weight:700; font-size:.88rem; padding:.42rem .85rem; border-radius:999px; }
@@ -150,11 +150,11 @@ section{ padding-block: clamp(3.4rem, 7.5vw, 6.5rem); position:relative; }
 .marquee .track span::after{ content:"•"; color: var(--clay); }
 
 /* intro */
-.intro-grid{ display:grid; grid-template-columns:1fr .82fr; gap: clamp(1.5rem,4vw,3.5rem); align-items:center; }
+.intro-grid{ display:grid; grid-template-columns:1fr minmax(240px, 300px); gap: clamp(1.5rem,4vw,3rem); align-items:center; }
 @media (max-width:58rem){ .intro-grid{ grid-template-columns:1fr; } }
 .frame{ overflow:hidden; border-radius: var(--radius); border:1.5px solid var(--hair); box-shadow: var(--shadow); background: var(--paper-2); }
 .photo-figure{ margin:0; }
-.intro-grid .photo-figure{ max-width:290px; margin-inline:auto; }
+.intro-grid .photo-figure{ max-width:300px; margin-inline:auto; }
 .intro-grid .photo-figure img{ aspect-ratio:3/3.7; width:100%; object-fit:cover; }
 
 /* ledger */
@@ -303,7 +303,7 @@ section{ padding-block: clamp(3.4rem, 7.5vw, 6.5rem); position:relative; }
       </div>
       <div class="hero-portrait reveal">
         <figure data-parallax="-5">
-          <img src="img/15.jpg" alt="Bhuvana R" loading="eager">
+          <img src="15.jpg" alt="Bhuvana R" loading="eager">
         </figure>
         <span class="tag">Hi, I'm Bhuvana 👋</span>
       </div>
@@ -339,7 +339,7 @@ section{ padding-block: clamp(3.4rem, 7.5vw, 6.5rem); position:relative; }
         <p class="sub-p">Off the clock, I run, I read, and I play music. Same instinct every time: show up, and keep getting better.</p>
       </div>
       <figure class="photo-figure reveal" data-parallax="-6">
-        <div class="frame"><img src="img/13.jpg" alt="Bhuvana working by a window in golden light"></div>
+        <div class="frame"><img src="13.jpg" alt="Bhuvana working by a window in golden light"></div>
       </figure>
     </div>
   </div>
@@ -368,9 +368,9 @@ section{ padding-block: clamp(3.4rem, 7.5vw, 6.5rem); position:relative; }
         <div class="shot">
           <div class="cslider" data-slider>
             <div class="sl-track">
-              <figure class="slide"><img src="img/2.png" alt="The Match Engine dashboard" loading="lazy"><figcaption>The home screen: every call booked, held and recorded, at a glance.</figcaption></figure>
-              <figure class="slide"><img src="img/3.png" alt="The Match Engine scheduling view" loading="lazy"><figcaption>Scheduling: every call laid out by day, booked one or many at once.</figcaption></figure>
-              <figure class="slide"><img src="img/4.png" alt="The Match Engine session tracking" loading="lazy"><figcaption>Tracking how each session went, across every programme.</figcaption></figure>
+              <figure class="slide"><img src="2.png" alt="The Match Engine dashboard" loading="lazy"><figcaption>The home screen: every call booked, held and recorded, at a glance.</figcaption></figure>
+              <figure class="slide"><img src="3.png" alt="The Match Engine scheduling view" loading="lazy"><figcaption>Scheduling: every call laid out by day, booked one or many at once.</figcaption></figure>
+              <figure class="slide"><img src="4.png" alt="The Match Engine session tracking" loading="lazy"><figcaption>Tracking how each session went, across every programme.</figcaption></figure>
             </div>
             <button class="sl-btn cs-prev" type="button" data-dir="-1" aria-label="Previous screen">&lsaquo;</button>
             <button class="sl-btn cs-next" type="button" data-dir="1" aria-label="Next screen">&rsaquo;</button>
@@ -385,7 +385,7 @@ section{ padding-block: clamp(3.4rem, 7.5vw, 6.5rem); position:relative; }
       </article>
       <article class="card reveal">
         <div class="shot shot-wide">
-          <div class="shot-scroll"><img src="img/1.png" alt="The full automation workflow I built" loading="lazy"></div>
+          <div class="shot-scroll"><img src="1.png" alt="The full automation workflow I built" loading="lazy"></div>
           <span class="scroll-hint" aria-hidden="true">Scroll to see the whole flow &rarr;</span>
         </div>
         <div class="meat">
@@ -419,9 +419,9 @@ section{ padding-block: clamp(3.4rem, 7.5vw, 6.5rem); position:relative; }
       <p class="big-p body-col" style="margin-top:1.1rem">At <strong>Keep Knockin'</strong>, a career community startup, I got strangers to care, then gave them a reason to return. Real posts, real comments, real people.</p>
     </div>
     <div class="kk-grid reveal">
-      <figure class="kk-item"><img src="img/8.png" alt="Keep Knockin' 'Hear from the Team' branded graphic"><figcaption>Content that gave the community a face and a voice.</figcaption></figure>
-      <figure class="kk-item"><img src="img/9.png" alt="A Keep Knockin' community post"><figcaption>Posts built to start conversations, not just impressions.</figcaption></figure>
-      <figure class="kk-item"><img src="img/7.png" alt="Engagement and comments on a Keep Knockin' post"><figcaption>And the part that matters. People actually showing up.</figcaption></figure>
+      <figure class="kk-item"><img src="8.png" alt="Keep Knockin' 'Hear from the Team' branded graphic"><figcaption>Content that gave the community a face and a voice.</figcaption></figure>
+      <figure class="kk-item"><img src="9.png" alt="A Keep Knockin' community post"><figcaption>Posts built to start conversations, not just impressions.</figcaption></figure>
+      <figure class="kk-item"><img src="7.png" alt="Engagement and comments on a Keep Knockin' post"><figcaption>And the part that matters. People actually showing up.</figcaption></figure>
     </div>
   </div>
 </section>
@@ -439,10 +439,10 @@ section{ padding-block: clamp(3.4rem, 7.5vw, 6.5rem); position:relative; }
     </div>
     <figure class="hslide reveal" data-hslide>
       <div class="hs-track">
-        <img src="img/10.jpg" alt="Bhuvana in the cockpit during an NCC Air Wing sortie">
-        <img src="img/11.jpg" alt="Bhuvana in uniform in front of the aircraft" loading="lazy">
-        <img src="img/17.jpg" alt="With fellow cadets at NCC camp" loading="lazy">
-        <img src="img/12.jpg" alt="The squadron at the Air Force base" loading="lazy">
+        <img src="10.jpg" alt="Bhuvana in the cockpit during an NCC Air Wing sortie">
+        <img src="11.jpg" alt="Bhuvana in uniform in front of the aircraft" loading="lazy">
+        <img src="17.jpg" alt="With fellow cadets at NCC camp" loading="lazy">
+        <img src="12.jpg" alt="The squadron at the Air Force base" loading="lazy">
       </div>
       <span class="hs-hint" aria-hidden="true">Hover to see more</span>
     </figure>
@@ -471,7 +471,7 @@ section{ padding-block: clamp(3.4rem, 7.5vw, 6.5rem); position:relative; }
         <p class="sub-p">That consistency, doing the thing especially when I don't feel like it, is the quiet habit behind everything else here.</p>
       </div>
       <figure class="ph run reveal" data-parallax="-6">
-        <img src="img/14.jpg" alt="Bhuvana mid-run at a midnight cross country race">
+        <img src="14.jpg" alt="Bhuvana mid-run at a midnight cross country race">
       </figure>
     </div>
   </div>
@@ -482,7 +482,7 @@ section{ padding-block: clamp(3.4rem, 7.5vw, 6.5rem); position:relative; }
   <div class="wrap">
     <div class="split">
       <figure class="ph music reveal" data-parallax="-5">
-        <img src="img/18.jpg" alt="Bhuvana with her first keyboard performance award">
+        <img src="18.jpg" alt="Bhuvana with her first keyboard performance award">
       </figure>
       <div class="reveal">
         <span class="chap"><span class="no">06</span> Off the clock</span>
@@ -517,7 +517,7 @@ section{ padding-block: clamp(3.4rem, 7.5vw, 6.5rem); position:relative; }
         <p class="sub-p">Also: NCC 'C' Certificate, grade A, and University Rank 10. I care less about trophies than what they stand for, which is showing up and following through.</p>
       </div>
       <figure class="ph award reveal" data-parallax="-6">
-        <img src="img/16.jpg" alt="Bhuvana receiving the Rising Star award">
+        <img src="16.jpg" alt="Bhuvana receiving the Rising Star award">
       </figure>
     </div>
   </div>
